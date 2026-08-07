@@ -1,0 +1,27 @@
+.glow {
+
+  position: fixed;
+
+  width: 700px;
+
+  height: 700px;
+
+  border-radius: 50%;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(100,255,100,.45),
+    transparent 70%
+  );
+
+  filter: blur(90px);
+
+  transform: translate(-50%, -50%);
+
+  pointer-events: none;
+
+  z-index: -1;
+
+  transition: 0.2s linear;
+}
