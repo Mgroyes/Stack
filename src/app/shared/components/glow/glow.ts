@@ -1,8 +1,4 @@
-import {
-  Component,
-  HostListener,
-  signal
-} from '@angular/core';
+import { Component, HostListener, signal } from '@angular/core';
 
 @Component({
   selector: 'app-glow',
@@ -12,19 +8,17 @@ import {
 })
 export class Glow {
 
-  x = signal(50);
+  x = signal(window.innerWidth / 2);
 
-  y = signal(50);
+  y = signal(window.innerHeight / 2);
 
-  @HostListener('mousemove', ['$event'])
-  move(event: MouseEvent) {
+  @HostListener('window:mousemove', ['$event'])
+  onMouseMove(event: MouseEvent) {
 
-    const x = (event.clientX / window.innerWidth) * 100;
+    this.x.set(event.clientX);
 
-    const y = (event.clientY / window.innerHeight) * 100;
+    this.y.set(event.clientY);
 
-    this.x.set(x);
-
-    this.y.set(y);
   }
+
 }
