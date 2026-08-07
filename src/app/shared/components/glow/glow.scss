@@ -8,11 +8,11 @@
 
   border-radius: 50%;
 
-  background:
-  radial-gradient(
+  background: radial-gradient(
     circle,
-    rgba(100,255,100,.45),
-    transparent 70%
+    rgba(109, 255, 85, .45) 0%,
+    rgba(109, 255, 85, .18) 40%,
+    transparent 85%
   );
 
   filter: blur(90px);
@@ -23,5 +23,8 @@
 
   z-index: -1;
 
-  transition: 0.2s linear;
+  transition:
+    left .15s linear,
+    top .15s linear;
+
 }
