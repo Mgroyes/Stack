@@ -4,6 +4,12 @@ export const routes: Routes = [
 
   {
     path: '',
+    redirectTo: 'hero',
+    pathMatch: 'full'
+  },
+
+  {
+    path: 'hero',
     loadComponent: () =>
       import('./pages/home/home')
         .then(m => m.Home)
@@ -36,4 +42,5 @@ export const routes: Routes = [
       import('./pages/project-detail/project-detail')
         .then(m => m.ProjectDetail)
   }
+
 ];
