@@ -1,9 +1,9 @@
-<main class="portfolio">
+<div class="portfolio">
 
   <section class="portfolio__intro">
 
     <p>
-      Desarrollador Frontend con experiencia en Angular,React,
+      Desarrollador Frontend con experiencia en Angular, React,
       TypeScript, JavaScript y desarrollo de interfaces modernas.
     </p>
 
@@ -21,23 +21,24 @@
   </section>
 
 
-  <section class="portfolio__navigation">
+  <nav class="portfolio__navigation" aria-label="Secciones del portafolio">
 
-    <a class="portfolio__item" href="#">
+    <a
+      class="portfolio__item"
+      routerLink="/stack">
 
       <span class="portfolio__number">
         01
       </span>
 
       <span class="portfolio__label">
-        EDUCACIÓN&nbsp;&nbsp;STACK TÉCNICO
+        EDUCACIÓN/STACK TÉCNICO
       </span>
 
       <svg
         class="portfolio__arrow"
         viewBox="0 0 24 24"
         fill="none"
-        xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true">
 
         <path
@@ -52,7 +53,9 @@
     </a>
 
 
-    <a class="portfolio__item" href="#">
+    <a
+      class="portfolio__item"
+      routerLink="/experience">
 
       <span class="portfolio__number">
         02
@@ -66,7 +69,6 @@
         class="portfolio__arrow"
         viewBox="0 0 24 24"
         fill="none"
-        xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true">
 
         <path
@@ -81,7 +83,9 @@
     </a>
 
 
-    <a class="portfolio__item" href="#">
+    <a
+      class="portfolio__item"
+      routerLink="/project-detail">
 
       <span class="portfolio__number">
         03
@@ -95,7 +99,6 @@
         class="portfolio__arrow"
         viewBox="0 0 24 24"
         fill="none"
-        xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true">
 
         <path
@@ -109,6 +112,6 @@
 
     </a>
 
-  </section>
+  </nav>
 
-</main>
+</div>

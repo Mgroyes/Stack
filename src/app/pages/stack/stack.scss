@@ -1,0 +1,682 @@
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+// =====================================================
+// MAIN
+// =====================================================
+
+.stack {
+  width: 100%;
+  max-width: 1300px;
+
+  min-height: 100vh;
+
+  margin: 0 auto;
+
+  padding: 70px 60px 60px;
+
+  position: relative;
+  z-index: 2;
+
+  box-sizing: border-box;
+}
+
+
+// =====================================================
+// HEADER
+// =====================================================
+
+.stack__header {
+  width: 100%;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  position: relative;
+}
+
+.stack__header h1 {
+  margin: 0;
+
+  font-size: clamp(3.4rem, 5vw, 5rem);
+
+  font-weight: 800;
+
+  line-height: 0.95;
+
+  letter-spacing: -2.5px;
+}
+
+.stack__page {
+  position: absolute;
+
+  top: -25px;
+  right: -5px;
+
+  font-size: 4rem;
+
+  font-weight: 800;
+
+  line-height: 1;
+
+  color: rgba(0, 0, 0, 0.08);
+
+  user-select: none;
+}
+
+
+// =====================================================
+// CONTENT
+// =====================================================
+
+.stack__content {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.05fr)
+    minmax(420px, 0.95fr);
+
+  column-gap: 100px;
+
+  margin-top: 100px;
+}
+
+
+// =====================================================
+// EDUCATION
+// =====================================================
+
+.education {
+  min-width: 0;
+}
+
+.education__timeline {
+  position: relative;
+
+  padding-left: 55px;
+}
+
+.education__timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 10px;
+  top: 12px;
+  bottom: 8px;
+
+  width: 1px;
+
+  background: #777;
+}
+
+
+// =====================================================
+// EDUCATION ITEM
+// =====================================================
+
+.education__item {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    55px
+    minmax(0, 1fr);
+
+  column-gap: 20px;
+
+  min-height: 145px;
+
+  padding-bottom: 40px;
+}
+
+.education__item:last-child {
+  padding-bottom: 0;
+}
+
+
+// =====================================================
+// POINT
+// =====================================================
+
+.education__point {
+  position: absolute;
+
+  left: -49px;
+  top: 7px;
+
+  width: 10px;
+  height: 10px;
+
+  border-radius: 50%;
+
+  background: #111;
+
+  z-index: 2;
+}
+
+
+// =====================================================
+// LOGO
+// =====================================================
+
+
+
+.education__logo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+
+// =====================================================
+// EDUCATION TEXT
+// =====================================================
+
+.education__content {
+  padding-top: 0;
+}
+
+.education__content h2 {
+  margin: 0;
+
+  font-size: 21px;
+
+  font-weight: 500;
+
+  line-height: 1.15;
+
+  letter-spacing: -0.3px;
+}
+
+.education__content h3 {
+  margin: 4px 0 0;
+
+  font-size: 18px;
+
+  font-weight: 400;
+
+  color: #555;
+
+  line-height: 1.25;
+}
+
+.education__content p {
+  max-width: 410px;
+
+  margin: 15px 0 0;
+
+  font-size: 16px;
+
+  font-weight: 400;
+
+  line-height: 1.25;
+
+  color: #999;
+}
+
+
+// =====================================================
+// TECHNICAL STACK
+// =====================================================
+
+.technical-stack {
+  width: 100%;
+}
+
+
+// =====================================================
+// ACCORDION
+// =====================================================
+
+.stack__accordion {
+  width: 100%;
+
+  border-bottom: 1px solid #aaa;
+}
+
+.stack__accordion:first-child {
+  border-top: 1px solid #aaa;
+}
+
+
+// =====================================================
+// BUTTON
+// =====================================================
+
+.stack__accordion-button {
+  width: 100%;
+
+  min-height: 58px;
+
+  padding: 0;
+
+  border: 0;
+
+  background: transparent;
+
+  color: #111;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  text-align: left;
+
+  font-family: inherit;
+
+  cursor: pointer;
+}
+
+.stack__accordion-button > span:first-child {
+  font-size: 17px;
+
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+
+// =====================================================
+// ARROW
+// =====================================================
+
+.stack__arrow {
+  width: 24px;
+  height: 24px;
+
+  flex-shrink: 0;
+
+  color: #222;
+
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.stack__accordion--open .stack__arrow {
+  transform: rotate(90deg);
+}
+
+
+// =====================================================
+// ACCORDION CONTENT
+// =====================================================
+
+.stack__accordion-content {
+  padding: 0 40px 25px 0;
+
+  animation: accordionOpen 0.25s ease;
+}
+
+.stack__accordion-content p {
+  margin: 0;
+
+  max-width: 560px;
+
+  font-size: 16px;
+
+  line-height: 1.4;
+
+  color: #777;
+}
+
+.stack__accordion-content p + p {
+  margin-top: 12px;
+}
+
+@keyframes accordionOpen {
+
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+// =====================================================
+// FOOTER
+// =====================================================
+
+.stack__footer {
+  width: 100%;
+
+  margin-top: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+// =====================================================
+// HOME
+// =====================================================
+
+.stack__home {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #777;
+
+  font-size: 16px;
+
+  text-decoration: none;
+}
+
+.stack__home span:last-child {
+  border-bottom: 1px solid #777;
+
+  padding-bottom: 2px;
+}
+
+.stack__home-arrow {
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #444;
+}
+
+.stack__home-arrow svg {
+  width: 24px;
+  height: 24px;
+}
+
+
+// =====================================================
+// NEXT
+// =====================================================
+
+.stack__next {
+  min-width: 280px;
+
+  height: 64px;
+
+  padding: 0 22px;
+
+  box-sizing: border-box;
+
+  border-radius: 10px;
+
+  background: #d9d9d9;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: #111;
+
+  text-decoration: none;
+
+  font-size: 18px;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.stack__next:hover {
+  background: #cfcfcf;
+
+  transform: translateY(-2px);
+}
+
+.stack__next-arrow {
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stack__next-arrow svg {
+  width: 24px;
+  height: 24px;
+}
+
+
+// =====================================================
+// LARGE TABLET
+// =====================================================
+
+@media (max-width: 1100px) {
+
+  .stack {
+    max-width: calc(100% - 80px);
+
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .stack__content {
+    grid-template-columns: 1fr;
+
+    row-gap: 80px;
+  }
+
+  .technical-stack {
+    max-width: 700px;
+  }
+
+}
+
+
+// =====================================================
+// TABLET
+// =====================================================
+
+@media (max-width: 768px) {
+
+  .stack {
+    max-width: calc(100% - 48px);
+
+    padding-top: 60px;
+    padding-bottom: 50px;
+  }
+
+  .stack__header h1 {
+    font-size: clamp(2.8rem, 10vw, 4rem);
+
+    letter-spacing: -1.8px;
+  }
+
+  .stack__page {
+    top: -15px;
+    right: 0;
+
+    font-size: 3rem;
+  }
+
+  .stack__content {
+    margin-top: 70px;
+
+    row-gap: 65px;
+  }
+
+
+  // =====================================================
+  // EDUCATION — RESPONSIVE
+  // =====================================================
+
+  .education__timeline {
+    padding-left: 0;
+  }
+
+  .education__timeline::before {
+    display: none;
+  }
+
+  .education__item {
+    grid-template-columns: 45px minmax(0, 1fr);
+
+    column-gap: 15px;
+
+    min-height: 135px;
+
+    padding-bottom: 35px;
+  }
+
+  .education__point {
+    display: none;
+  }
+
+  .education__logo {
+    width: 40px;
+    
+  }
+
+  .education__content h2 {
+    font-size: 18px;
+  }
+
+  .education__content h3 {
+    font-size: 16px;
+  }
+
+  .education__content p {
+    font-size: 15px;
+  }
+
+
+  // =====================================================
+  // TECHNICAL STACK
+  // =====================================================
+
+  .stack__accordion-button {
+    min-height: 55px;
+  }
+
+  .stack__accordion-button > span:first-child {
+    font-size: 16px;
+  }
+
+  .stack__accordion-content {
+    padding-right: 20px;
+  }
+
+  .stack__accordion-content p {
+    font-size: 15px;
+  }
+
+
+  // =====================================================
+  // FOOTER
+  // =====================================================
+
+  .stack__footer {
+  margin-top: 60px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: stretch;
+
+  gap: 25px;
+}
+
+.stack__next {
+  width: 100%;
+
+  order: 1;
+}
+
+.stack__home {
+  order: 2;
+
+  align-self: flex-start;
+}
+
+
+// =====================================================
+// SMALL MOBILE
+// =====================================================
+
+@media (max-width: 520px) {
+
+  .stack {
+    max-width: calc(100% - 32px);
+
+    padding-top: 45px;
+  }
+
+  .stack__header h1 {
+    font-size: 43px;
+  }
+
+  .stack__page {
+    font-size: 2.5rem;
+  }
+
+  .stack__content {
+    margin-top: 60px;
+  }
+
+  .education__timeline {
+    padding-left: 0;
+  }
+
+  .education__item {
+    grid-template-columns: 38px minmax(0, 1fr);
+
+    column-gap: 12px;
+  }
+
+  .education__point {
+    display: none;
+  }
+
+  .education__content h2 {
+    font-size: 16px;
+  }
+
+  .education__content h3 {
+    font-size: 14px;
+  }
+
+  .education__content p {
+    margin-top: 10px;
+
+    font-size: 14px;
+  }
+
+  .stack__accordion-button > span:first-child {
+    font-size: 14px;
+  }
+
+  .stack__arrow {
+    font-size: 22px;
+  }
+
+  .stack__next {
+    min-width: 0;
+
+    height: 60px;
+
+    font-size: 16px;
+  }
+
+}
+}

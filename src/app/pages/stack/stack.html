@@ -1,1 +1,471 @@
-<p>stack works!</p>
+<main class="stack">
+
+  <!-- =======================================
+       HEADER
+  ======================================== -->
+
+  <header class="stack__header">
+
+    <h1>
+      STACK TÉCNICO
+    </h1>
+
+    <span class="stack__page">
+      01
+    </span>
+
+  </header>
+
+
+  <!-- =======================================
+       CONTENT
+  ======================================== -->
+
+  <div class="stack__content">
+
+
+    <!-- =====================================
+         EDUCATION
+    ====================================== -->
+
+    <section class="education">
+
+      <div class="education__timeline">
+
+
+        <!-- UNIVERSIDAD -->
+
+        <article class="education__item">
+
+          <span class="education__point"></span>
+
+          <div class="education__logo">
+
+            
+
+              <img
+                src="images/logo-udea2.png"
+                alt="Universidad de Antioquia">
+           
+
+          </div>
+
+          <div class="education__content">
+
+            <h2>
+              Universidad de Antioquia/2025
+            </h2>
+
+            <h3>
+              Talento tech/ Bootcamp programación
+            </h3>
+
+            <p>
+              Levantamiento de la información,
+              modelado de bases de datos, HTML,
+              CSS, JavaScript, Java, PHP, MYSQL.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- POLITÉCNICO -->
+
+        <article class="education__item">
+
+          <span class="education__point"></span>
+
+          <div class="education__logo">
+
+             <div class="education__logo">
+
+            
+
+              <img
+                src="images/logo-poli.png"
+                alt="politécnico de Colombia">
+           
+
+          </div>
+
+          </div>
+
+          <div class="education__content">
+
+            <h2>
+              Politécnico de Colombia/2025
+            </h2>
+
+            <h3>
+              Desarrollo de software
+            </h3>
+
+            <p>
+              Levantamiento de la información,
+              modelado de bases de datos, HTML,
+              CSS, JavaScript, Java, PHP, MYSQL.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- BELLAS ARTES -->
+
+        <article class="education__item">
+
+          <span class="education__point"></span>
+
+          <div class="education__logo">
+
+             <div class="education__logo">
+
+            
+
+              <img
+                src="images/logo-fuba.png"
+                alt="bellas artes">
+           
+
+          </div>
+
+          </div>
+
+          <div class="education__content">
+
+            <h2>
+              Bellas artes/2020
+            </h2>
+
+            <h3>
+              Diseño visual
+            </h3>
+
+            <p>
+              Diseño de experiencias, diseño
+              multimedia, creación conceptualización
+              y diseño de producto.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         TECHNICAL STACK
+    ====================================== -->
+
+    <section class="technical-stack">
+
+
+      <!-- FRONTEND -->
+
+      <article
+        class="stack__accordion"
+        [class.stack__accordion--open]="isOpen('frontend')">
+
+        <button
+          type="button"
+          class="stack__accordion-button"
+          (click)="toggleSection('frontend')">
+
+          <span>
+            FRONTEND
+          </span>
+
+          <svg
+            class="stack__arrow"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+
+            <path
+              d="M5 19L19 5M9 5H19V15"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+
+          </svg>
+
+        </button>
+
+
+        @if (isOpen('frontend')) {
+
+          <div class="stack__accordion-content">
+
+            <p>
+              Angular, React, TypeScript, JavaScript,
+              HTML5 y CSS3.
+            </p>
+
+            <p>
+              Desarrollo de interfaces responsivas,
+              componentes reutilizables y consumo
+              de APIs REST.
+            </p>
+
+          </div>
+
+        }
+
+      </article>
+
+
+      <!-- UX/UI -->
+
+      <article
+        class="stack__accordion"
+        [class.stack__accordion--open]="isOpen('uxui')">
+
+        <button
+          type="button"
+          class="stack__accordion-button"
+          (click)="toggleSection('uxui')">
+
+          <span>
+            UX/UI
+          </span>
+
+          <svg
+            class="stack__arrow"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+
+            <path
+              d="M5 19L19 5M9 5H19V15"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+
+          </svg>
+
+        </button>
+
+
+        @if (isOpen('uxui')) {
+
+          <div class="stack__accordion-content">
+
+            <p>
+              Figma, wireframes, prototipos,
+              arquitectura de información y
+              diseño de interfaces.
+            </p>
+
+            <p>
+              Experiencia previa en diseño visual
+              aplicada al desarrollo de productos
+              digitales.
+            </p>
+
+          </div>
+
+        }
+
+      </article>
+
+
+      <!-- ARQUITECTURA -->
+
+      <article
+        class="stack__accordion"
+        [class.stack__accordion--open]="isOpen('architecture')">
+
+        <button
+          type="button"
+          class="stack__accordion-button"
+          (click)="toggleSection('architecture')">
+
+          <span>
+            ARQUITECTURA
+          </span>
+
+          <svg
+            class="stack__arrow"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+
+            <path
+              d="M5 19L19 5M9 5H19V15"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+
+          </svg>
+
+        </button>
+
+
+        @if (isOpen('architecture')) {
+
+          <div class="stack__accordion-content">
+
+            <p>
+              Arquitectura basada en componentes,
+              separación de responsabilidades y
+              organización modular.
+            </p>
+
+            <p>
+              Manejo de rutas, servicios,
+              modelos y estructuras reutilizables
+              en aplicaciones Frontend.
+            </p>
+
+          </div>
+
+        }
+
+      </article>
+
+
+      <!-- BACKEND -->
+
+      <article
+        class="stack__accordion"
+        [class.stack__accordion--open]="isOpen('backend')">
+
+        <button
+          type="button"
+          class="stack__accordion-button"
+          (click)="toggleSection('backend')">
+
+          <span>
+            BACKEND (NIVEL BÁSICO)
+          </span>
+
+          <svg
+            class="stack__arrow"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+
+            <path
+              d="M5 19L19 5M9 5H19V15"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+
+          </svg>
+
+        </button>
+
+
+        @if (isOpen('backend')) {
+
+          <div class="stack__accordion-content">
+
+            <p>
+              Node.js, Express, MySQL y consumo
+              de servicios mediante APIs REST.
+            </p>
+
+            <p>
+              Manejo básico de servidores,
+              persistencia de datos y comunicación
+              entre frontend y backend.
+            </p>
+
+          </div>
+
+        }
+
+      </article>
+
+    </section>
+
+  </div>
+
+
+  <!-- =======================================
+       FOOTER
+  ======================================== -->
+
+  <footer class="stack__footer">
+
+
+    <!-- HOME -->
+
+    <a
+      routerLink="/hero"
+      class="stack__home">
+
+      <span class="stack__home-arrow">
+
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+
+          <path
+            d="M19 5L5 19M15 19H5V9"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round" />
+
+        </svg>
+
+      </span>
+
+      <span>
+        Inicio
+      </span>
+
+    </a>
+
+
+    <!-- NEXT -->
+
+    <a
+      routerLink="/experience"
+      class="stack__next">
+
+      <span>
+        Experiencia/logros
+      </span>
+
+      <span class="stack__next-arrow">
+
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+
+          <path
+            d="M5 19L19 5M9 5H19V15"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round" />
+
+        </svg>
+
+      </span>
+
+    </a>
+
+  </footer>
+
+</main>
