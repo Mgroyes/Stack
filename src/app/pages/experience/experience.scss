@@ -1,0 +1,945 @@
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+// =====================================================
+// MAIN
+// =====================================================
+
+.experience {
+  width: 100%;
+  max-width: 1300px;
+
+  min-height: 100vh;
+
+  margin: 0 auto;
+
+  padding: 70px 60px 60px;
+
+  position: relative;
+  z-index: 2;
+
+  box-sizing: border-box;
+}
+
+
+// =====================================================
+// HEADER
+// =====================================================
+
+.experience__header {
+  width: 100%;
+
+  position: relative;
+}
+
+.experience__header h1 {
+  margin: 0;
+
+  font-size: clamp(3.4rem, 5vw, 5rem);
+
+  font-weight: 800;
+
+  line-height: 0.95;
+
+  letter-spacing: -2.5px;
+}
+
+.experience__page {
+  position: fixed;
+
+  top: 20px;
+  right: 24px;
+
+  font-size: 4rem;
+
+  font-weight: 800;
+
+  line-height: 1;
+
+  color: rgba(0, 0, 0, 0.08);
+
+  user-select: none;
+}
+
+
+// =====================================================
+// EXPERIENCE CONTENT
+// =====================================================
+
+.experience__content {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  column-gap: 80px;
+
+  margin-top: 95px;
+}
+
+
+// =====================================================
+// COLUMN
+// =====================================================
+
+.experience__column {
+  min-width: 0;
+}
+
+.experience__timeline {
+  position: relative;
+
+  padding-left: 55px;
+}
+
+
+// =====================================================
+// TIMELINE
+// =====================================================
+
+.experience__timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 10px;
+  top: 5px;
+  bottom: 0;
+
+  width: 1px;
+
+  background: #777;
+}
+
+
+// =====================================================
+// EXPERIENCE ITEM
+// =====================================================
+
+.experience__item {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: 55px minmax(0, 1fr);
+
+  column-gap: 20px;
+
+  min-height: 155px;
+
+  padding-bottom: 35px;
+}
+
+.experience__item:last-child {
+  padding-bottom: 0;
+}
+
+
+// =====================================================
+// POINT
+// =====================================================
+
+.experience__point {
+  position: absolute;
+
+  left: -49px;
+  top: 8px;
+
+  width: 10px;
+  height: 10px;
+
+  border-radius: 50%;
+
+  background: #111;
+
+  z-index: 2;
+}
+
+
+// =====================================================
+// LOGO
+// =====================================================
+
+.experience__logo {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.experience__logo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+
+// =====================================================
+// DETAILS
+// =====================================================
+
+.experience__details {
+  min-width: 0;
+}
+
+.experience__details h2 {
+  margin: 0;
+
+  font-size: 21px;
+
+  font-weight: 500;
+
+  line-height: 1.15;
+
+  letter-spacing: -0.3px;
+}
+
+.experience__details p {
+  max-width: 470px;
+
+  margin: 10px 0 0;
+
+  font-size: 16px;
+
+  font-weight: 400;
+
+  line-height: 1.18;
+
+  color: #999;
+}
+
+
+// =====================================================
+// PROJECTS
+// =====================================================
+
+.projects {
+  width: 100%;
+
+  margin-top: 65px;
+
+  padding: 0 30px;
+
+  box-sizing: border-box;
+
+  border-radius: 10px;
+
+  background: #d9d9d9;
+
+}
+
+
+// =====================================================
+// PROJECTS TRIGGER
+// =====================================================
+
+.projects__trigger {
+  width: 100%;
+
+  min-height: 64px;
+
+  padding: 0 0;
+
+  border: 0;
+
+  background: transparent;
+
+  color: #111;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  text-align: left;
+
+  font-family: inherit;
+
+  font-size: 18px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.projects__trigger:hover {
+ 
+
+  transform: translateY(-2px);
+
+ 
+}
+
+.projects__arrow {
+  width: 25px;
+  height: 25px;
+
+  flex-shrink: 0;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.projects__arrow--open {
+  transform: rotate(90deg);
+}
+
+
+// =====================================================
+// PROJECTS LIST
+// =====================================================
+
+.projects__list {
+  width: 100%;
+
+  padding-bottom: 55px;
+
+  animation: projectsOpen 0.3s ease;
+}
+
+
+// =====================================================
+// PROJECT
+// =====================================================
+
+.project {
+  width: 100%;
+
+  border-bottom: 1px solid #777;
+}
+
+.project:first-child {
+  border-top: 1px solid #777;
+}
+
+
+// =====================================================
+// PROJECT TRIGGER
+// =====================================================
+
+.project__trigger {
+  width: 100%;
+
+  min-height: 65px;
+
+  padding: 0 38px;
+
+  border: 0;
+
+  background: transparent;
+
+  
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  text-align: left;
+
+  font-family: inherit;
+
+  font-size: 18px;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+
+}
+
+.project__arrow {
+  width: 25px;
+  height: 25px;
+
+  flex-shrink: 0;
+
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.project__arrow--open {
+  transform: rotate(90deg);
+}
+
+
+// =====================================================
+// PROJECT CONTENT
+// =====================================================
+
+.project__content {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: minmax(0, 1.4fr) minmax(220px, 0.8fr);
+
+  column-gap: 50px;
+
+  padding: 20px 38px 28px;
+
+  box-sizing: border-box;
+
+  animation: projectOpen 0.25s ease;
+}
+
+
+// =====================================================
+// DESCRIPTION
+// =====================================================
+
+.project__description {
+  min-width: 0;
+
+  padding-right: 20px;
+}
+
+.project__description strong {
+  display: block;
+
+  max-width: 600px;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  line-height: 1.3;
+
+  color: #111;
+}
+
+.project__description p {
+  margin: 12px 0 0;
+
+  font-size: 15px;
+
+  font-weight: 400;
+
+  line-height: 1.25;
+
+  color: #999;
+}
+
+
+// =====================================================
+// TECHNOLOGIES
+// =====================================================
+
+.project__technologies {
+  min-width: 0;
+
+  padding-left: 50px;
+
+  border-left: 1px solid #aaa;
+}
+
+.project__technologies span {
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-size: 15px;
+
+  font-weight: 400;
+
+  color: #111;
+}
+
+.project__technologies p {
+  margin: 0;
+
+  font-size: 15px;
+
+  line-height: 1.35;
+
+  color: #999;
+}
+
+
+// =====================================================
+// ANIMATIONS
+// =====================================================
+
+@keyframes projectsOpen {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+}
+
+@keyframes projectOpen {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+}
+
+
+// =====================================================
+// FOOTER
+// =====================================================
+
+.experience__footer {
+  width: 100%;
+
+  margin-top: 25px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+
+// =====================================================
+// HOME
+// =====================================================
+
+.experience__home {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #999;
+
+  font-size: 16px;
+
+  text-decoration: none;
+}
+
+.experience__home span {
+  border-bottom: 1px solid #777;
+
+  padding-bottom: 2px;
+}
+
+.experience__home-arrow {
+  width: 25px;
+  height: 25px;
+
+  color: #444;
+
+  flex-shrink: 0;
+}
+
+.experience__arrow{
+     width: 25px;
+  height: 25px;
+
+  color: #444;
+
+  flex-shrink: 0;
+}
+
+
+// =====================================================
+// REPOSITORY
+// =====================================================
+
+.experience__repository {
+  min-width: 280px;
+
+  height: 64px;
+
+  padding: 0 22px;
+
+  box-sizing: border-box;
+
+  border-radius: 10px;
+
+  background: #d9d9d9;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  color: #111;
+
+  text-decoration: none;
+
+  font-size: 18px;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.experience__repository:hover {
+  background: #cfcfcf;
+
+  transform: translateY(-2px);
+}
+
+
+// =====================================================
+// LARGE TABLET
+// =====================================================
+
+@media (max-width: 1100px) {
+
+  .experience {
+    max-width: calc(100% - 80px);
+
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .experience__content {
+    column-gap: 50px;
+  }
+
+  .experience__timeline {
+    padding-left: 45px;
+  }
+
+  .experience__item {
+    grid-template-columns: 45px minmax(0, 1fr);
+
+    column-gap: 15px;
+  }
+
+  .experience__point {
+    left: -39px;
+  }
+
+  .project__content {
+    column-gap: 30px;
+  }
+
+}
+
+
+// =====================================================
+// TABLET
+// =====================================================
+
+@media (max-width: 768px) {
+
+  .experience {
+    max-width: calc(100% - 48px);
+
+    padding-top: 60px;
+
+    padding-bottom: 50px;
+  }
+
+  .experience__header h1 {
+    font-size: clamp(2.8rem, 10vw, 4rem);
+
+    letter-spacing: -1.8px;
+  }
+
+  .experience__page {
+    top: 15px;
+
+    right: 0;
+
+    font-size: 3rem;
+  }
+
+  .experience__content {
+    grid-template-columns: 1fr;
+
+    row-gap: 55px;
+
+    margin-top: 70px;
+  }
+
+
+  // -----------------------------------------------
+  // REMOVE TIMELINE
+  // -----------------------------------------------
+
+  .experience__timeline {
+    padding-left: 0;
+  }
+
+  .experience__timeline::before {
+    display: none;
+  }
+
+  .experience__point {
+    display: none;
+  }
+
+
+  // -----------------------------------------------
+  // EXPERIENCE ITEM
+  // -----------------------------------------------
+
+  .experience__item {
+    grid-template-columns: 45px minmax(0, 1fr);
+
+    column-gap: 15px;
+
+    min-height: 0;
+
+    padding-bottom: 35px;
+  }
+
+  .experience__logo {
+    width: 40px;
+
+    height: 40px;
+  }
+
+  .experience__details h2 {
+    font-size: 18px;
+  }
+
+  .experience__details p {
+    font-size: 15px;
+  }
+
+
+  // -----------------------------------------------
+  // PROJECTS
+  // -----------------------------------------------
+
+  .projects {
+    margin-top: 35px;
+
+    padding: 0 20px;
+  }
+
+  .projects__trigger {
+    min-height: 70px;
+
+    font-size: 16px;
+  }
+
+  .projects__list {
+    padding-bottom: 30px;
+  }
+
+  .project__trigger {
+    min-height: 60px;
+
+    padding: 0 10px;
+
+    font-size: 16px;
+  }
+
+  .project__content {
+    grid-template-columns: 1fr;
+
+    row-gap: 25px;
+
+    padding: 15px 10px 25px;
+  }
+
+  .project__description {
+    padding-right: 0;
+  }
+
+  .project__description strong {
+    font-size: 14px;
+  }
+
+  .project__description p {
+    font-size: 14px;
+  }
+
+  .project__technologies {
+    padding-left: 0;
+
+    padding-top: 20px;
+
+    border-left: 0;
+
+    border-top: 1px solid #aaa;
+  }
+
+  .project__technologies span {
+    font-size: 14px;
+  }
+
+  .project__technologies p {
+    font-size: 14px;
+  }
+
+
+  // -----------------------------------------------
+  // FOOTER
+  // -----------------------------------------------
+
+  .experience__footer {
+    margin-top: 35px;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 25px;
+  }
+
+  .experience__home {
+    order: 2;
+  }
+
+  .experience__repository {
+    order: 1;
+
+    width: 100%;
+
+    min-width: 0;
+  }
+
+}
+
+
+// =====================================================
+// SMALL MOBILE
+// =====================================================
+
+@media (max-width: 520px) {
+
+  .experience {
+    max-width: calc(100% - 32px);
+
+    padding-top: 45px;
+  }
+
+  .experience__header h1 {
+    font-size: 43px;
+  }
+
+  .experience__page {
+    font-size: 2.5rem;
+  }
+
+  .experience__content {
+    margin-top: 60px;
+
+    row-gap: 40px;
+  }
+
+  .experience__item {
+    grid-template-columns: 38px minmax(0, 1fr);
+
+    column-gap: 12px;
+
+    padding-bottom: 30px;
+  }
+
+  .experience__logo {
+    width: 34px;
+
+    height: 34px;
+  }
+
+  .experience__details h2 {
+    font-size: 16px;
+  }
+
+  .experience__details p {
+    margin-top: 9px;
+
+    font-size: 14px;
+
+    line-height: 1.2;
+  }
+
+
+  // -----------------------------------------------
+  // PROJECTS
+  // -----------------------------------------------
+
+  .projects {
+    margin-top: 25px;
+
+    padding: 0 15px;
+  }
+
+  .projects__trigger {
+    min-height: 62px;
+
+    font-size: 14px;
+  }
+
+  .project__trigger {
+    min-height: 58px;
+
+    padding: 0 5px;
+
+    font-size: 14px;
+  }
+
+  .project__content {
+    padding-left: 5px;
+
+    padding-right: 5px;
+  }
+
+  .project__description strong {
+    font-size: 13px;
+  }
+
+  .project__description p {
+    font-size: 13px;
+  }
+
+  .project__technologies span {
+    font-size: 13px;
+  }
+
+  .project__technologies p {
+    font-size: 13px;
+  }
+
+
+  // -----------------------------------------------
+  // FOOTER
+  // -----------------------------------------------
+
+  .experience__projects {
+    height: 60px;
+  }
+
+  .experience__repository {
+    height: 60px;
+
+    font-size: 16px;
+  }
+
+}
