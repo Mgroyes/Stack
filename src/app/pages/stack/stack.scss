@@ -32,11 +32,9 @@
 
 .stack__header {
   width: 100%;
-
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-
   position: relative;
 }
 
@@ -75,7 +73,7 @@
 // =====================================================
 
 .stack__content {
-  display: grid;
+display: grid;
 
   grid-template-columns:
     minmax(0, 1.05fr)
@@ -478,8 +476,8 @@
   }
 
   .technical-stack {
-    max-width: 700px;
-  }
+  max-width: 700px;
+}
 
 }
 
@@ -511,7 +509,7 @@
   }
 
   .stack__content {
-    margin-top: 70px;
+   margin-top: 70px;
 
     row-gap: 65px;
   }
@@ -599,7 +597,6 @@
 
 .stack__next {
   width: 100%;
-
   order: 1;
 }
 
@@ -632,6 +629,8 @@
 
   .stack__content {
     margin-top: 60px;
+    
+    row-gap: 40px;
   }
 
   .education__timeline {
@@ -642,6 +641,7 @@
     grid-template-columns: 38px minmax(0, 1fr);
 
     column-gap: 12px;
+    
   }
 
   .education__point {

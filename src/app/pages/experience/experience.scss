@@ -37,7 +37,7 @@
 }
 
 .experience__header h1 {
-  margin: 0;
+   margin: 0;
 
   font-size: clamp(3.4rem, 5vw, 5rem);
 
@@ -49,10 +49,10 @@
 }
 
 .experience__page {
-  position: fixed;
+  position: absolute;
 
-  top: 20px;
-  right: 24px;
+  top: -25px;
+  right: -5px;
 
   font-size: 4rem;
 
@@ -894,7 +894,7 @@
   .projects__trigger {
     min-height: 62px;
 
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .project__trigger {
