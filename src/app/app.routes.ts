@@ -37,7 +37,7 @@ export const routes: Routes = [
   },
 
   {
-    path: 'project/:id',
+    path: 'project-detail',
     loadComponent: () =>
       import('./pages/project-detail/project-detail')
         .then(m => m.ProjectDetail)
