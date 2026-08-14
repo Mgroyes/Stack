@@ -8,4 +8,11 @@ import { RouterLink } from '@angular/router';
   templateUrl: './project-detail.html',
   styleUrl: './project-detail.scss'
 })
-export class ProjectDetail {}
+export class ProjectDetail {
+
+  openExternal(event: MouseEvent, url: string): void {
+    event.preventDefault();
+
+    window.open(url, '_blank');
+  }
+}

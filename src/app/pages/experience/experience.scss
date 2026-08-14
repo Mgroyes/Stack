@@ -48,23 +48,6 @@
   letter-spacing: -2.5px;
 }
 
-.experience__page {
-  position: absolute;
-
-  top: -25px;
-  right: -5px;
-
-  font-size: 4rem;
-
-  font-weight: 800;
-
-  line-height: 1;
-
-  color: rgba(0, 0, 0, 0.08);
-
-  user-select: none;
-}
-
 
 // =====================================================
 // EXPERIENCE CONTENT
@@ -669,13 +652,6 @@
     letter-spacing: -1.8px;
   }
 
-  .experience__page {
-    top: 15px;
-
-    right: 0;
-
-    font-size: 3rem;
-  }
 
   .experience__content {
     grid-template-columns: 1fr;
@@ -844,9 +820,6 @@
     font-size: 43px;
   }
 
-  .experience__page {
-    font-size: 2.5rem;
-  }
 
   .experience__content {
     margin-top: 60px;

@@ -7,4 +7,9 @@ import { RouterLink } from '@angular/router';
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })
-export class Home {}
+export class Home {
+  openCV(): void {
+    window.open('/CvDesarrolloMg.pdf', '_blank');
+  }
+  
+}

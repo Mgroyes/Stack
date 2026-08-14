@@ -163,7 +163,7 @@
 
   display: flex;
 
-  justify-content: center;
+   flex-direction: column;
 
   padding: 0 24px;
 }
@@ -172,7 +172,7 @@
 .project-detail__home {
   display: inline-flex;
 
-  align-items: center;
+  justify-content: center;
 
   gap: 8px;
 
@@ -231,15 +231,7 @@
 @media (max-width: 640px) {
 
   .project-detail {
-    padding-bottom: 50px;
-  }
-
-
-  .project-detail__page {
-    top: 28px;
-    right: 28px;
-
-    font-size: 38px;
+    padding-bottom: 100px;
   }
 
 
