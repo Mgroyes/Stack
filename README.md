@@ -1,59 +1,96 @@
-# Portfolio
+# Portfolio — Miguel Rodríguez Yepes
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.1.2.
+Portfolio web personal desarrollado con Angular, enfocado en presentar
+experiencia, stack tecnológico y proyectos de desarrollo de software mediante
+una arquitectura moderna, modular y preparada para escalar.
 
-## Development server
+El proyecto está construido como una Single Page Application (SPA),
+utilizando componentes standalone, Angular Router, Lazy loading carga diferida de
+componentes y una estructura organizada por páginas y componentes
+compartidos.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+##  Tecnologías
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular 22
+- TypeScript
+- HTML5
+- SCSS
+- Angular Router
+- RxJS
+- Bootstrap 5
+- Bootstrap Icons
+- Lucide
+- npm
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+##  Características
 
-```bash
-ng generate component component-name
-```
+- Arquitectura basada en componentes standalone.
+- Navegación mediante Angular Router.
+- Lazy loading de páginas mediante `loadComponent`.
+- Estructura organizada por páginas y componentes compartidos.
+- Componentes reutilizables.
+- Diseño responsive.
+- Estilos independientes mediante SCSS.
+- Componente global `Glow` reutilizable.
+- Arquitectura preparada para incorporar nuevas funcionalidades.
+- Separación entre páginas y componentes compartidos.
+- Estructura preparada para escalar el portfolio.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+##  Estructura del proyecto
 
-## Building
+La estructura utiliza una organización basada en páginas (`pages`) y
+componentes reutilizables (`shared`).
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```text
+src/
+└── app/
+    ├── app.config.ts
+    ├── app.html
+    ├── app.routes.ts
+    ├── app.scss
+    ├── app.ts
+    │
+    ├── pages/
+    │   ├── home/
+    │   │   ├── home.html
+    │   │   ├── home.scss
+    │   │   ├── home.spec.ts
+    │   │   └── home.ts
+    │   │
+    │   ├── stack/
+    │   │   ├── stack.html
+    │   │   ├── stack.scss
+    │   │   ├── stack.spec.ts
+    │   │   └── stack.ts
+    │   │
+    │   ├── experience/
+    │   │   ├── experience.html
+    │   │   ├── experience.scss
+    │   │   ├── experience.spec.ts
+    │   │   └── experience.ts
+    │   │
+    │   ├── portfolio/
+    │   │   ├── portfolio.html
+    │   │   ├── portfolio.scss
+    │   │   ├── portfolio.spec.ts
+    │   │   └── portfolio.ts
+    │   │
+    │   └── project-detail/
+    │       ├── project-detail.html
+    │       ├── project-detail.scss
+    │       ├── project-detail.spec.ts
+    │       └── project-detail.ts
+    │
+    └── shared/
+        └── components/
+            └── glow/
+                ├── glow.html
+                ├── glow.scss
+                ├── glow.spec.ts
+                └── glow.ts
