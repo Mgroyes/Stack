@@ -9,7 +9,7 @@ import { RouterLink } from '@angular/router';
 })
 export class Home {
   openCV(): void {
-    window.open('/CvDesarrolloMg.pdf', '_blank');
+    window.open('/CvMiguel.pdf', '_blank');
   }
   
 }
