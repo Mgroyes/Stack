@@ -42,6 +42,12 @@ compartidos.
 
 ---
 
+##  link del proyecto
+
+https://stack-sand.vercel.app/hero
+
+---
+
 ##  Estructura del proyecto
 
 La estructura utiliza una organización basada en páginas (`pages`) y
