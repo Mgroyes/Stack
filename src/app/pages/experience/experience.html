@@ -1,852 +1,99 @@
-<main class="experience">
-
-  <!-- =======================================
-       HEADER
-  ======================================== -->
-
-  <header class="experience__header">
-
-    <h1>
-      EXPERIENCIA
-    </h1>
-
-  
-
-  </header>
-
-
-  <!-- =======================================
-       EXPERIENCE CONTENT
-  ======================================== -->
-
-  <section class="experience__content">
-
-
-    <!-- =====================================
-         LEFT COLUMN
-    ====================================== -->
-
-    <div class="experience__column">
-
-      <div class="experience__timeline">
-
-
-        <!-- BRIDGETECH -->
-
-        <article class="experience__item">
-
-          <span class="experience__point"></span>
-
-          <div class="experience__logo">
-            <img
-              src="images/b_tech.png"
-              alt="Bridgetech">
-          </div>
-
-          <div class="experience__details">
-
-            <h2>
-              Bridgetech/2026
-            </h2>
-
-            <p>
-              - Soporte funcional para plataformas institucionales.<br>
-              - Capacitación a usuarios sobre sistemas documentales.<br>
-              - Acompañamiento en procesos de adopción tecnológica.<br>
-              - Comunicación entre usuarios finales y equipos técnicos.<br>
-              - Resolución de incidencias funcionales.
-            </p>
-
-          </div>
-
-        </article>
-
-
-        <!-- CIBER NACIÓN -->
-
-        <article class="experience__item">
-
-          <span class="experience__point"></span>
-
-          <div class="experience__logo">
-            <img
-              src="images/cibernación.png"
-              alt="Ciber Nación">
-          </div>
-
-          <div class="experience__details">
-
-            <h2>
-              Ciber Nación/2025
-            </h2>
-
-            <p>
-              - Diseño de interfaces en Figma.<br>
-              - Interpretación de historias de usuario.<br>
-              - Creación de wireframes y prototipos.<br>
-              - Diseño de flujos de navegación (User Flows).<br>
-              - Colaboración con equipos de desarrollo.
-            </p>
-
-          </div>
-
-        </article>
-
-
-        <!-- TRIIDY -->
-
-        <article class="experience__item">
-
-          <span class="experience__point"></span>
-
-          <div class="experience__logo">
-            <img
-              src="images/triidy.png"
-              alt="Triidy">
-          </div>
-
-          <div class="experience__details">
-
-            <h2>
-              Triidy/2025
-            </h2>
-
-            <p>
-              - Desarrollo de interfaces frontend.<br>
-              - Implementación de componentes utilizando Angular.<br>
-              - Maquetación responsive.<br>
-              - Validación funcional de nuevas características.<br>
-              - Pruebas de experiencia de usuario.<br>
-              - Colaboración con equipos de producto.
-            </p>
-
-          </div>
-
-        </article>
-
-      </div>
-
-    </div>
-
-
-    <!-- =====================================
-         RIGHT COLUMN
-    ====================================== -->
-
-    <div class="experience__column">
-
-      <div class="experience__timeline">
-
-
-        <!-- MCAD -->
-
-        <article class="experience__item">
-
-          <span class="experience__point"></span>
-
-          <div class="experience__logo">
-            <img
-              src="images/mcad2.png"
-              alt="MCAD">
-          </div>
-
-          <div class="experience__details">
-
-            <h2>
-              MCAD/2021
-            </h2>
-
-            <p>
-              - Optimización de experiencia de usuario.<br>
-              - Implementación de sitios corporativos.<br>
-              - Integración de contenido.<br>
-              - Trabajo con HTML, CSS y JavaScript.<br>
-              - Mantenimiento de plataformas digitales.
-            </p>
-
-          </div>
-
-        </article>
-
-
-        <!-- MICROCAD -->
-
-        <article class="experience__item">
-
-          <span class="experience__point"></span>
-
-          <div class="experience__logo">
-            <img
-              src="images/microcad.png"
-              alt="Microcad">
-          </div>
-
-          <div class="experience__details">
-
-            <h2>
-              Microcad/2020
-            </h2>
-
-            <p>
-              - Diseño de interfaces web.<br>
-              - Desarrollo y mantenimiento de sitios en WordPress.<br>
-              - Personalización con Divi y Elementor.<br>
-              - Adaptación responsive.<br>
-              - Diseño de landing pages.<br>
-              - Administración de contenido.
-            </p>
-
-          </div>
-
-        </article>
-
-
-        <!-- NEDIAR -->
-
-        <article class="experience__item">
-
-          <span class="experience__point"></span>
-
-          <div class="experience__logo">
-            <img
-              src="images/nediar_logo.png"
-              alt="Nediar SAS">
-          </div>
-
-          <div class="experience__details">
-
-            <h2>
-              Nediar SAS/2019
-            </h2>
-
-            <p>
-              - Diseño de interfaces digitales.<br>
-              - Creación de wireframes.<br>
-              - Diseño centrado en usuario.<br>
-              - Producción de contenido multimedia.<br>
-              - Colaboración con equipos de comunicación.
-            </p>
-
-          </div>
-
-        </article>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- =======================================
-       PROJECTS ACCORDION
-  ======================================== -->
-
-  <section
-    class="projects"
-    [class.projects--open]="isProjectsOpen">
-
-  
-  
+<main class="page">
+  <header class="header">
+    <h1 class="page__title">Experiencia</h1>
 
     <button
       type="button"
-      class="projects__trigger"
-      (click)="toggleProjects()">
-
-      <span>
-        Ver Proyectos
-      </span>
-
-      <svg
-        class="projects__arrow"
-        [class.projects__arrow--open]="isProjectsOpen"
-        viewBox="0 0 24 24"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true">
-
-        <path
-          d="M5 19L19 5M9 5H19V15"
-          stroke="currentColor"
-          stroke-width="1.4"
-          stroke-linecap="round"
-          stroke-linejoin="round" />
-
-      </svg>
-
+      class="cta cta--ghost"
+      (click)="projectsSection.scrollIntoView()"
+    >
+      Ver Proyectos
+      <i class="bi bi-arrow-down" aria-hidden="true"></i>
     </button>
+  </header>
 
+  <section class="jobs" aria-label="Experiencia laboral">
+    @for (job of jobs; track job.company) {
+      <article class="job">
+        <p class="job__year">{{ job.year }}</p>
 
-    <!-- =====================================
-         PROJECTS LIST
-    ====================================== -->
+        <div class="job__company">
+          <div class="logo">
+            <img [src]="job.logo" alt="" />
+          </div>
+          <h2>{{ job.company }}</h2>
+        </div>
 
-    @if (isProjectsOpen) {
-
-      <div class="projects__list">
-
-
-        <!-- =================================
-             APP FREELANCERS
-        ================================== -->
-
-        <article
-          class="project"
-          [class.project--open]="isProjectOpen('freelancers')">
-
-
-          <button
-            type="button"
-            class="project__trigger"
-            (click)="toggleProject('freelancers')">
-
-            <span>
-              APP Freelancers
-            </span>
-
-            <svg
-              class="project__arrow"
-              [class.project__arrow--open]="isProjectOpen('freelancers')"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-
-              <path
-                d="M5 19L19 5M9 5H19V15"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round" />
-
-            </svg>
-
-          </button>
-
-
-          @if (isProjectOpen('freelancers')) {
-
-            <div class="project__content">
-
-              <div class="project__description">
-
-                <strong>
-                  Aplicación web para la administración de clientes,
-                  proyectos y procesos de trabajo para profesionales
-                  independientes.
-                </strong>
-
-                <p>
-                  - Arquitectura Frontend basada en componentes.<br>
-                  - Componentes reutilizables.<br>
-                  - Gestión de formularios.<br>
-                  - Modelado de datos.<br>
-                  - Manejo de estados de la interfaz.<br>
-                  - Desarrollo de interfaces responsivas.<br>
-                  - Organización de flujos de trabajo.<br>
-                  - Buenas prácticas de estructura en Angular.
-                </p>
-
-              </div>
-
-              <div class="project__technologies">
-
-                <span>
-                  Tecnologías
-                </span>
-
-                <p>
-                  - Angular<br>
-                  - TypeScript<br>
-                  - MySQL<br>
-                  - Node.js + Express<br>
-                  - Tailwind CSS
-                </p>
-
-              </div>
-
-            </div>
-
+        <ul class="bullets">
+          @for (task of job.tasks; track task) {
+            <li>{{ task }}</li>
           }
-
-        </article>
-
-
-        <!-- =================================
-             GEOLOCALIZACIÓN FRONT
-        ================================== -->
-
-        <article
-          class="project"
-          [class.project--open]="isProjectOpen('geolocation')">
-
-          <button
-            type="button"
-            class="project__trigger"
-            (click)="toggleProject('geolocation')">
-
-            <span>
-              Geolocalización Front
-            </span>
-
-            <svg
-              class="project__arrow"
-              [class.project__arrow--open]="isProjectOpen('geolocation')"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-
-              <path
-                d="M5 19L19 5M9 5H19V15"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round" />
-
-            </svg>
-
-          </button>
-
-
-          @if (isProjectOpen('geolocation')) {
-
-            <div class="project__content">
-
-              <div class="project__description">
-
-                <strong>
-                  Interfaz web orientada a la visualización
-                  y gestión de información mediante geolocalización.
-                </strong>
-
-                <p>
-                  - Integración de mapas interactivos.<br>
-                  - Visualización de marcadores.<br>
-                  - Componentes reutilizables.<br>
-                  - Diseño responsive.<br>
-                  - Gestión de interacción con el mapa.
-                </p>
-
-              </div>
-
-              <div class="project__technologies">
-
-                <span>
-                  Tecnologías
-                </span>
-
-                <p>
-                  - Angular<br>
-                  - TypeScript<br>
-                  - HTML<br>
-                  - SCSS
-                </p>
-
-              </div>
-
-            </div>
-
-          }
-
-        </article>
-
-
-        <!-- =================================
-             API EXTERNA
-        ================================== -->
-
-        <article
-          class="project"
-          [class.project--open]="isProjectOpen('api')">
-
-          <button
-            type="button"
-            class="project__trigger"
-            (click)="toggleProject('api')">
-
-            <span>
-              Consumo de API Externa
-            </span>
-
-            <svg
-              class="project__arrow"
-              [class.project__arrow--open]="isProjectOpen('api')"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-
-              <path
-                d="M5 19L19 5M9 5H19V15"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round" />
-
-            </svg>
-
-          </button>
-
-
-          @if (isProjectOpen('api')) {
-
-            <div class="project__content">
-
-              <div class="project__description">
-
-                <strong>
-                  Aplicación frontend enfocada en el consumo,
-                  procesamiento y visualización de información
-                  proveniente de una API externa.
-                </strong>
-
-                <p>
-                  - Consumo de servicios REST.<br>
-                  - Manejo de respuestas HTTP.<br>
-                  - Renderizado dinámico de información.<br>
-                  - Componentización de la interfaz.<br>
-                  - Diseño responsive.
-                </p>
-
-              </div>
-
-              <div class="project__technologies">
-
-                <span>
-                  Tecnologías
-                </span>
-
-                <p>
-                  - React<br>
-                  - Next.js<br>
-                  - JavaScript<br>
-                  - API REST
-                </p>
-
-              </div>
-
-            </div>
-
-          }
-
-        </article>
-
-
-        <!-- =================================
-             FRACTAL
-        ================================== -->
-
-        <article
-          class="project"
-          [class.project--open]="isProjectOpen('fractal')">
-
-          <button
-            type="button"
-            class="project__trigger"
-            (click)="toggleProject('fractal')">
-
-            <span>
-              Fractal Estudio Digital
-            </span>
-
-            <svg
-              class="project__arrow"
-              [class.project__arrow--open]="isProjectOpen('fractal')"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-
-              <path
-                d="M5 19L19 5M9 5H19V15"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round" />
-
-            </svg>
-
-          </button>
-
-
-          @if (isProjectOpen('fractal')) {
-
-            <div class="project__content">
-
-              <div class="project__description">
-
-                <strong>
-                  Landing SPA desarrollada para un estudio
-                  digital orientado a servicios creativos
-                  y presencia digital.
-                </strong>
-
-                <p>
-                  - Desarrollo de SPA.<br>
-                  - Diseño responsive.<br>
-                  - Integración de formulario de contacto.<br>
-                  - Optimización SEO.<br>
-                  - Optimización de rendimiento.<br>
-                  - Implementación y despliegue.
-                </p>
-
-              </div>
-
-              <div class="project__technologies">
-
-                <span>
-                  Tecnologías
-                </span>
-
-                <p>
-                  - Angular<br>
-                  - TypeScript<br>
-                  - Tailwind CSS<br>
-                  - Formspree<br>
-                  - Vercel
-                </p>
-
-              </div>
-
-            </div>
-
-          }
-
-        </article>
-
-
-        <!-- =================================
-             CHATBOT
-        ================================== -->
-
-        <article
-          class="project"
-          [class.project--open]="isProjectOpen('chatbot')">
-
-          <button
-            type="button"
-            class="project__trigger"
-            (click)="toggleProject('chatbot')">
-
-            <span>
-              Chatbot
-            </span>
-
-            <svg
-              class="project__arrow"
-              [class.project__arrow--open]="isProjectOpen('chatbot')"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-
-              <path
-                d="M5 19L19 5M9 5H19V15"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round" />
-
-            </svg>
-
-          </button>
-
-
-          @if (isProjectOpen('chatbot')) {
-
-            <div class="project__content">
-
-              <div class="project__description">
-
-                <strong>
-                  Aplicación web de chatbot con frontend,
-                  backend y persistencia de información.
-                </strong>
-
-                <p>
-                  - Desarrollo de interfaz chat.<br>
-                  - Comunicación frontend/backend.<br>
-                  - Manejo de servicios.<br>
-                  - Persistencia de datos.<br>
-                  - Arquitectura separada por capas.
-                </p>
-
-              </div>
-
-              <div class="project__technologies">
-
-                <span>
-                  Tecnologías
-                </span>
-
-                <p>
-                  - React<br>
-                  - Node.js<br>
-                  - MySQL<br>
-                  - JavaScript
-                </p>
-
-              </div>
-
-            </div>
-
-          }
-
-        </article>
-
-
-        <!-- =================================
-             LANDING CORPORATIVA
-        ================================== -->
-
-        <article
-          class="project"
-          [class.project--open]="isProjectOpen('landing')">
-
-          <button
-            type="button"
-            class="project__trigger"
-            (click)="toggleProject('landing')">
-
-            <span>
-              Landing Page Corporativa
-            </span>
-
-            <svg
-              class="project__arrow"
-              [class.project__arrow--open]="isProjectOpen('landing')"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-
-              <path
-                d="M5 19L19 5M9 5H19V15"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round" />
-
-            </svg>
-
-          </button>
-
-
-          @if (isProjectOpen('landing')) {
-
-            <div class="project__content">
-
-              <div class="project__description">
-
-                <strong>
-                  Landing page corporativa enfocada en
-                  presencia digital y comunicación de marca.
-                </strong>
-
-                <p>
-                  - Diseño de interfaz.<br>
-                  - Maquetación responsive.<br>
-                  - Estructuración de contenido.<br>
-                  - Optimización visual.<br>
-                  - Implementación frontend.
-                </p>
-
-              </div>
-
-              <div class="project__technologies">
-
-                <span>
-                  Tecnologías
-                </span>
-
-                <p>
-                  - HTML5<br>
-                  - CSS3<br>
-                  - JavaScript<br>
-                  - Bootstrap
-                </p>
-
-              </div>
-
-            </div>
-
-          }
-
-        </article>
-
-      </div>
-
+        </ul>
+      </article>
     }
-
   </section>
 
+  <section #projectsSection class="projects">
+    <h2 class="page__subtitle">Proyectos</h2>
 
-  <!-- =======================================
-       FOOTER
-  ======================================== -->
+    @for (project of projects; track project.id) {
+      <article class="panel project">
+        <h3>
+          <button
+            type="button"
+            class="project__trigger"
+            [attr.aria-expanded]="openProject() === project.id"
+            [attr.aria-controls]="'project-' + project.id"
+            (click)="toggleProject(project.id)"
+          >
+            {{ project.name }}
+            <i class="bi bi-plus-lg" aria-hidden="true"></i>
+          </button>
+        </h3>
 
-  <footer class="experience__footer">
+        <div
+          class="project__body"
+          [id]="'project-' + project.id"
+          [class.project__body--open]="openProject() === project.id"
+          [attr.inert]="openProject() === project.id ? null : ''"
+        >
+          <div class="project__clip">
+            <div class="project__content">
+              <div>
+                <p class="project__summary">{{ project.summary }}</p>
 
+                <ul class="bullets">
+                  @for (point of project.points; track point) {
+                    <li>{{ point }}</li>
+                  }
+                </ul>
+              </div>
 
-    <!-- HOME -->
+              <div>
+                <h4>Tecnologías</h4>
 
-    <a
-      routerLink="/hero"
-      class="experience__home">
+                <ul class="chips">
+                  @for (tech of project.technologies; track tech) {
+                    <li>{{ tech }}</li>
+                  }
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    }
+  </section>
 
-      <svg
-        class="experience__home-arrow"
-        viewBox="0 0 24 24"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true">
-
-        <path
-          d="M19 5L5 19M5 9V19H15"
-          stroke="currentColor"
-          stroke-width="1.4"
-          stroke-linecap="round"
-          stroke-linejoin="round" />
-
-      </svg>
-
-      <span>
-        Inicio
-      </span>
-
+  <nav class="pager" aria-label="Continuar">
+    <a class="cta cta--ghost" routerLink="/hero">
+      <i class="bi bi-arrow-left" aria-hidden="true"></i>
+      Inicio
     </a>
 
-
-    <!-- REPOSITORY -->
-
-    <a
-      routerLink="/project-detail"
-      class="experience__repository">
-
-      <span>
-        Repositorio
-      </span>
-
-      <svg
-        class="experience__arrow"
-        viewBox="0 0 24 24"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true">
-
-        <path
-          d="M5 19L19 5M9 5H19V15"
-          stroke="currentColor"
-          stroke-width="1.4"
-          stroke-linecap="round"
-          stroke-linejoin="round" />
-
-      </svg>
-
+    <a class="cta" routerLink="/project-detail">
+      Repositorio
+      <i class="bi bi-arrow-right" aria-hidden="true"></i>
     </a>
-
-  </footer>
-
+  </nav>
 </main>

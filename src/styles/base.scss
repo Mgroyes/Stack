@@ -6,20 +6,46 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header) + 24px);
 }
 
 body {
-
-  font-family: 'Poppins', sans-serif;
-
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
   background: var(--bg);
-
   color: var(--text);
-
   overflow-x: hidden;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
 }
 
-a {
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a,
+a:hover {
   text-decoration: none;
   color: inherit;
 }
@@ -28,11 +54,159 @@ img {
   max-width: 100%;
 }
 
+:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 4px;
+}
+
 .container {
-
   width: 90%;
-
   max-width: var(--container);
-
   margin: auto;
+}
+
+// =====================================================
+// PIEZAS COMPARTIDAS POR TODAS LAS PÁGINAS
+// =====================================================
+
+.page {
+  width: 90%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: clamp(48px, 8vw, 96px) 0;
+}
+
+.page__title {
+  font-size: clamp(2.6rem, 7vw, 4.8rem);
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.page__subtitle {
+  margin: clamp(64px, 9vw, 112px) 0 32px;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+// Panel: el borde y el fondo se iluminan cerca del mouse.
+// --mx y --my los actualiza el componente Glow.
+.panel {
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background:
+    radial-gradient(420px circle at var(--mx, -999px) var(--my, -999px), var(--glow-panel), transparent)
+      fixed padding-box,
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    radial-gradient(380px circle at var(--mx, -999px) var(--my, -999px), var(--glow-border), transparent)
+      fixed border-box,
+    linear-gradient(var(--line), var(--line)) border-box;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 26px;
+  border: 1px solid var(--accent);
+  border-radius: 40px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+
+  &:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: var(--on-accent);
+  }
+
+  &--ghost {
+    background: transparent;
+    border-color: var(--line);
+    color: var(--text);
+
+    &:hover {
+      background: transparent;
+      border-color: var(--accent-text);
+      color: var(--accent-text);
+    }
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  li {
+    padding: 4px 12px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    font-size: 0.9rem;
+  }
+}
+
+.bullets li {
+  position: relative;
+  padding-left: 22px;
+  color: var(--muted);
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.72em;
+    width: 10px;
+    height: 2px;
+    background: var(--accent-text);
+  }
+}
+
+// Recuadro blanco para que los logos se lean en ambos temas
+.logo {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+// Navegación al final de cada página
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: clamp(64px, 9vw, 112px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after,
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+    transition: none !important;
+  }
 }

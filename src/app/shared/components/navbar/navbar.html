@@ -1,0 +1,60 @@
+<header class="navbar">
+  <div class="navbar__inner">
+    <a class="navbar__brand" routerLink="/hero" (click)="closeMenu()">
+      Miguel Rodríguez<span>.</span>
+    </a>
+
+    <nav
+      id="menu"
+      class="navbar__links"
+      [class.navbar__links--open]="menuOpen()"
+      aria-label="Navegación principal"
+    >
+      @for (link of links; track link.path) {
+        <a
+          [routerLink]="link.path"
+          routerLinkActive="active"
+          ariaCurrentWhenActive="page"
+          (click)="closeMenu()"
+        >
+          {{ link.label }}
+        </a>
+      }
+    </nav>
+
+    <button
+      type="button"
+      class="theme-switch"
+      role="switch"
+      aria-label="Tema oscuro"
+      [attr.aria-checked]="theme.current() === 'dark'"
+      [title]="theme.current() === 'dark' ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'"
+      (click)="theme.toggle()"
+    >
+      <span class="theme-switch__knob">
+        <i
+          class="bi"
+          [class.bi-moon-stars-fill]="theme.current() === 'dark'"
+          [class.bi-sun-fill]="theme.current() === 'light'"
+          aria-hidden="true"
+        ></i>
+      </span>
+    </button>
+
+    <button
+      type="button"
+      class="navbar__menu"
+      aria-controls="menu"
+      [attr.aria-expanded]="menuOpen()"
+      [attr.aria-label]="menuOpen() ? 'Cerrar menú' : 'Abrir menú'"
+      (click)="toggleMenu()"
+    >
+      <i
+        class="bi"
+        [class.bi-list]="!menuOpen()"
+        [class.bi-x-lg]="menuOpen()"
+        aria-hidden="true"
+      ></i>
+    </button>
+  </div>
+</header>

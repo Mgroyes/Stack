@@ -1,0 +1,47 @@
+// Tema oscuro (por defecto)
+:root {
+  color-scheme: dark;
+
+  --bg: #101310;
+  --surface: #171c18;
+  --line: #2b332c;
+  --text: #f5f5ef;
+  --muted: #a7b0a4;
+
+  --accent: #c4f568; // fondos de botones
+  --accent-hover: #d6ff85;
+  --on-accent: #101310; // texto sobre --accent
+  --accent-text: #c4f568; // textos e iconos destacados
+
+  // Glow del mouse
+  --glow-1: rgba(160, 245, 90, 0.26);
+  --glow-2: rgba(160, 245, 90, 0.1);
+  --glow-panel: rgba(196, 245, 104, 0.09);
+  --glow-border: rgba(196, 245, 104, 0.85);
+
+  --font-title: 'Space Grotesk', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --container: 1180px;
+  --radius: 20px;
+  --header: 72px;
+}
+
+// Tema claro
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #fafcf7;
+  --surface: #ffffff;
+  --line: #dbe2d5;
+  --text: #121611;
+  --muted: #525c4e;
+
+  --accent-hover: #b4ea4f;
+  --accent-text: #3d6f0b;
+
+  --glow-1: rgba(109, 255, 85, 0.45);
+  --glow-2: rgba(109, 255, 85, 0.18);
+  --glow-panel: rgba(109, 255, 85, 0.16);
+  --glow-border: rgba(74, 150, 20, 0.8);
+}

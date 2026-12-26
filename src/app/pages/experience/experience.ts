@@ -1,39 +1,24 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
+
+import { JOBS, PROJECTS } from './experience.data';
 
 @Component({
   selector: 'app-experience',
   standalone: true,
   imports: [RouterLink],
   templateUrl: './experience.html',
-  styleUrl: './experience.scss'
+  styleUrl: './experience.scss',
 })
 export class Experience {
+  readonly jobs = JOBS;
 
-  isProjectsOpen = false;
+  readonly projects = PROJECTS;
 
-  openProject: string | null = null;
+  // El primer proyecto abre desplegado para mostrar que hay detalle
+  readonly openProject = signal<string | null>(PROJECTS[0].id);
 
-
-  toggleProjects(): void {
-    this.isProjectsOpen = !this.isProjectsOpen;
-
-    if (!this.isProjectsOpen) {
-      this.openProject = null;
-    }
+  toggleProject(id: string): void {
+    this.openProject.update((current) => (current === id ? null : id));
   }
-
-
-  toggleProject(project: string): void {
-    this.openProject =
-      this.openProject === project
-        ? null
-        : project;
-  }
-
-
-  isProjectOpen(project: string): boolean {
-    return this.openProject === project;
-  }
-
 }

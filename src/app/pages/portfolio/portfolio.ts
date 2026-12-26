@@ -5,6 +5,12 @@ import { RouterLink } from '@angular/router';
   selector: 'app-portfolio',
   imports: [RouterLink],
   templateUrl: './portfolio.html',
-  styleUrl: './portfolio.scss'
+  styleUrl: './portfolio.scss',
 })
-export class Portfolio {}
+export class Portfolio {
+  readonly sections = [
+    { number: '01', label: 'Educación/Stack técnico', path: '/stack' },
+    { number: '02', label: 'Experiencia/Logros', path: '/experience' },
+    { number: '03', label: 'Repositorio', path: '/project-detail' },
+  ];
+}

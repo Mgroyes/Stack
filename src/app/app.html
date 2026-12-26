@@ -1,2 +1,23 @@
 <app-glow></app-glow>
-<router-outlet />
+<app-navbar></app-navbar>
+
+<div class="content">
+  <router-outlet />
+</div>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <p>© {{ year }} Miguel Rodríguez Yepes</p>
+
+    <ul class="footer__links">
+      <li><a href="mailto:mgroyes22@gmail.com">Correo</a></li>
+      <li><a href="tel:+573166156506">Teléfono</a></li>
+      <li>
+        <a href="https://www.behance.net/miguelrodrigu" target="_blank" rel="noopener">Behance</a>
+      </li>
+      <li>
+        <a href="https://github.com/Mgroyes?tab=repositories" target="_blank" rel="noopener">GitHub</a>
+      </li>
+    </ul>
+  </div>
+</footer>

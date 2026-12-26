@@ -6,13 +6,6 @@ import { RouterLink } from '@angular/router';
   standalone: true,
   imports: [RouterLink],
   templateUrl: './project-detail.html',
-  styleUrl: './project-detail.scss'
+  styleUrl: './project-detail.scss',
 })
-export class ProjectDetail {
-
-  openExternal(event: MouseEvent, url: string): void {
-    event.preventDefault();
-
-    window.open(url, '_blank');
-  }
-}
+export class ProjectDetail {}

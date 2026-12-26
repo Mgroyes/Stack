@@ -1,404 +1,74 @@
-:host {
-  display: block;
-  width: 100%;
-  min-height: 100vh;
-}
-
-h1.title__header {
-  margin: 0;
-
-  font-size: clamp(3.4rem, 5vw, 5rem);
-
-  font-weight: 800;
-
-  line-height: 0.95;
-
-  letter-spacing: -2.5px;
-}
-
-.portfolio {
-  width: 100%;
-  max-width: 1140px;
-
-  min-height: 100vh;
-
-  margin: 0 auto;
-
-  padding: 150px 0 90px;
-
-  position: relative;
-  z-index: 2;
-}
-
-
-/* =========================================
-   INTRO / CARDS
-========================================= */
-
-.portfolio__intro {
-  width: 100%;
-  max-width: none;
-
-  margin-top: 55px;
-
+.intro {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-
-  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 20px;
+  margin-top: 48px;
 }
 
-.portfolio__card {
-  min-height: 207px;
+.intro__card {
+  padding: 28px;
 
-  padding: 32px;
+  i {
+    color: var(--accent-text);
+    font-size: 1.6rem;
+  }
 
-  display: flex;
-  align-items: flex-start;
+  h2 {
+    margin: 20px 0 10px;
+    font-size: 1.5rem;
+  }
 
-  background-color: #e5e5e5;
-
-  border-radius: 8px;
-
-  box-sizing: border-box;
+  p {
+    color: var(--muted);
+  }
 }
 
-.portfolio__card p {
-  margin: 0;
-
-  font-size: 18px;
-  font-weight: 400;
-
-  line-height: 1.27;
-
-  letter-spacing: -0.25px;
-
-  color: #555;
+.sections {
+  margin-top: clamp(56px, 8vw, 96px);
+  border-top: 1px solid var(--line);
 }
 
-
-/* =========================================
-   NAVIGATION
-========================================= */
-
-.portfolio__navigation {
-  width: 100%;
-
-  margin-top: 105px;
-}
-
-
-/* =========================================
-   ITEM
-========================================= */
-
-.portfolio__item {
-  width: 100%;
-  height: 78px;
-
+.sections__item {
   display: flex;
   align-items: center;
-
-  position: relative;
-
-  color: #111;
-  text-decoration: none;
-
-  border-bottom: 1px solid #777;
-
-  transition: background-color 0.25s ease;
-}
-
-.portfolio__item:hover {
-  color: #111;
-  background-color: rgba(0, 0, 0, 0.015);
-}
-
-
-/* =========================================
-   NUMBER
-========================================= */
-
-.portfolio__number {
-  width: 90px;
-
-  flex-shrink: 0;
-
-  font-size: 48px;
-  font-weight: 800;
-
-  line-height: 1;
-
-  letter-spacing: -2px;
-
-  color: #a1a1a1;
-}
-
-
-/* =========================================
-   LABEL
-========================================= */
-
-.portfolio__label {
-  margin-left: auto;
-
-  padding-right: 70px;
-
-  font-size: 20px;
-  font-weight: 400;
-
-  line-height: 1;
-
-  white-space: nowrap;
-}
-
-
-/* =========================================
-   ARROW ICON
-========================================= */
-
-.portfolio__arrow {
-  position: absolute;
-
-  right: 5px;
-  top: 50%;
-
-  width: 24px;
-  height: 24px;
-
-  transform: translateY(-50%);
-
-  color: #222;
-
+  gap: clamp(16px, 4vw, 48px);
+  padding: clamp(20px, 3vw, 32px) 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-title);
   transition:
-    transform 0.25s ease,
-    opacity 0.25s ease;
+    padding 0.3s,
+    border-color 0.3s;
+
+  i {
+    margin-left: auto;
+    font-size: 1.5rem;
+    transition: transform 0.3s;
+  }
+
+  &:hover {
+    padding-left: 16px;
+    border-color: var(--accent-text);
+
+    .sections__label,
+    i {
+      color: var(--accent-text);
+    }
+
+    i {
+      transform: translate(4px, -4px);
+    }
+  }
 }
 
-
-/* =========================================
-   HOVER
-========================================= */
-
-.portfolio__item:hover .portfolio__arrow {
-  transform: translate(3px, -53%);
+.sections__number {
+  color: var(--accent-text);
+  font-size: 1.1rem;
+  font-weight: 500;
 }
 
-
-/* =========================================
-   LARGE TABLET
-========================================= */
-
-@media (max-width: 1200px) {
-
-  .portfolio {
-    max-width: calc(100% - 100px);
-
-    padding-top: 135px;
-  }
-
-  .portfolio__intro {
-    gap: 20px;
-  }
-
-  .portfolio__card {
-    padding: 28px;
-  }
-
-  .portfolio__card p {
-    font-size: 18px;
-  }
-
-  .portfolio__navigation {
-    margin-top: 95px;
-  }
-
-  .portfolio__number {
-    width: 82px;
-
-    font-size: 45px;
-  }
-
-  .portfolio__label {
-    font-size: 19px;
-
-    padding-right: 65px;
-  }
-
-}
-
-
-/* =========================================
-   TABLET
-========================================= */
-
-@media (max-width: 992px) {
-
-  .portfolio {
-    max-width: calc(100% - 80px);
-
-    padding-top: 120px;
-  }
-
-  .portfolio__intro {
-    gap: 16px;
-  }
-
-  .portfolio__card {
-    min-height: 190px;
-
-    padding: 24px;
-  }
-
-  .portfolio__card p {
-    font-size: 17px;
-
-    line-height: 1.3;
-  }
-
-  .portfolio__navigation {
-    margin-top: 85px;
-  }
-
-  .portfolio__item {
-    height: 74px;
-  }
-
-  .portfolio__number {
-    width: 76px;
-
-    font-size: 42px;
-  }
-
-  .portfolio__label {
-    font-size: 18px;
-
-    padding-right: 60px;
-  }
-
-}
-
-
-/* =========================================
-   MOBILE
-========================================= */
-
-@media (max-width: 768px) {
-
-  h1.title__header {
-    font-size: 43px;
-  }
-
-  .portfolio {
-    width: calc(100% - 48px);
-
-    max-width: none;
-
-    padding: 90px 0 60px;
-  }
-
-  .portfolio__intro {
-    grid-template-columns: 1fr;
-
-    gap: 16px;
-
-    margin-top: 40px;
-  }
-
-  .portfolio__card {
-    min-height: 0;
-
-    padding: 24px;
-  }
-
-  .portfolio__card p {
-    font-size: 17px;
-
-    line-height: 1.32;
-  }
-
-  .portfolio__navigation {
-    margin-top: 70px;
-  }
-
-  .portfolio__item {
-    height: 68px;
-  }
-
-  .portfolio__number {
-    width: 65px;
-
-    font-size: 38px;
-
-    letter-spacing: -1.5px;
-  }
-
-  .portfolio__label {
-    padding-right: 45px;
-
-    font-size: 15px;
-  }
-
-  .portfolio__arrow {
-    right: 0;
-
-    width: 21px;
-    height: 21px;
-  }
-
-}
-
-
-/* =========================================
-   SMALL MOBILE
-========================================= */
-
-@media (max-width: 520px) {
-
-  .portfolio {
-    width: calc(100% - 32px);
-
-    padding-top: 70px;
-  }
-
-  .portfolio__intro {
-    gap: 14px;
-
-    margin-top: 35px;
-  }
-
-  .portfolio__card {
-    padding: 22px;
-  }
-
-  .portfolio__card p {
-    font-size: 16px;
-
-    line-height: 1.35;
-  }
-
-  .portfolio__navigation {
-    margin-top: 90px;
-  }
-
-  .portfolio__item {
-    height: 64px;
-  }
-
-  .portfolio__number {
-    width: 54px;
-
-    font-size: 33px;
-  }
-
-  .portfolio__label {
-    padding-right: 35px;
-
-    font-size: 14px;
-  }
-
-  .portfolio__arrow {
-    width: 18px;
-    height: 18px;
-  }
-
+.sections__label {
+  font-size: clamp(1.35rem, 4vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
 }

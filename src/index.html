@@ -1,14 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="es" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <title>Portfolio</title>
+  <title>Miguel Rodríguez Yepes | Software Developer</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Miguel Rodríguez Yepes: desarrollo de aplicaciones web modernas con React, Angular y Node.js.">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Aplica el tema guardado antes de pintar la página, para evitar un parpadeo -->
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <app-root></app-root>

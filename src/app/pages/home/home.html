@@ -1,51 +1,45 @@
-<section class="hero">
+<main class="page hero">
+  <div class="hero__content">
+    <h1>Miguel <br /><span>Rodríguez</span> <br />Yepes</h1>
+
+    <h2>Software Developer</h2>
+
+    <p>
+      Desarrollo aplicaciones web modernas con React, Angular y Node.js, creando interfaces
+      funcionales y enfocadas en la experiencia del usuario.
+    </p>
+
+    <div class="hero__buttons">
+      <a class="cta" routerLink="/portfolio">
+        Ver Más
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </a>
+
+      <button type="button" class="cta cta--ghost" (click)="openCV()">
+        Ver PDF
+        <i class="bi bi-file-earmark-text" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
 
   <div class="hero__avatar">
     <img
-        src="images/foto-retrato.png"
-        
-    >
+      src="images/foto-retrato.png"
+      width="222"
+      height="267"
+      alt="Retrato de Miguel Rodríguez Yepes"
+    />
   </div>
 
-  <div class="hero__content">
+  <div class="hero__contact">
+    <a href="mailto:mgroyes22@gmail.com">
+      <i class="bi bi-envelope" aria-hidden="true"></i>
+      mgroyes22&#64;gmail.com
+    </a>
 
-    <h1>
-      Miguel <br>
-      Rodríguez Yepes
-    </h1>
-
-    <h2>
-      Software Developer
-    </h2>
-
-    <p>
-      Desarrollo aplicaciones web modernas con React, Angular
-      y Node.js, creando interfaces funcionales y enfocadas
-      en la experiencia del usuario.
-    </p>
-
-    <div class="hero__contact">
-
-      <span>
-        mgroyes22gmail.com
-      </span>
-
-      <span>
-        +57-3166156506
-      </span>
-
-    </div>
-
-   <div class="footer__buttons">
-     <button routerLink="/portfolio">
-      Ver Más
-    </button>
-
-    <button type="button" (click)="openCV()">
-      Ver PDF
-    </button>
-   </div>
-
+    <a href="tel:+573166156506">
+      <i class="bi bi-telephone" aria-hidden="true"></i>
+      +57-3166156506
+    </a>
   </div>
-
-</section>
+</main>

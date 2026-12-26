@@ -1,0 +1,138 @@
+:host {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  width: 90%;
+  max-width: var(--container);
+  height: var(--header);
+  margin: 0 auto;
+}
+
+.navbar__brand {
+  margin-right: auto;
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+
+  span {
+    color: var(--accent-text);
+  }
+}
+
+.navbar__links {
+  display: flex;
+  gap: 28px;
+
+  a {
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    color: var(--muted);
+    font-size: 1rem;
+    transition: color 0.2s;
+  }
+
+  a:hover {
+    color: var(--text);
+  }
+
+  a.active {
+    border-color: var(--accent-text);
+    color: var(--text);
+  }
+}
+
+.theme-switch {
+  flex-shrink: 0;
+  width: 60px;
+  height: 34px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  cursor: pointer;
+
+  &:hover {
+    border-color: var(--accent-text);
+  }
+}
+
+.theme-switch__knob {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.8rem;
+  transition: transform 0.3s cubic-bezier(0.3, 1.3, 0.6, 1);
+}
+
+.theme-switch[aria-checked='true'] .theme-switch__knob {
+  transform: translateX(26px);
+}
+
+.navbar__menu {
+  display: none;
+  width: 44px;
+  height: 44px;
+  margin-right: -10px;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+@media (max-width: 860px) {
+  .navbar__inner {
+    gap: 14px;
+  }
+
+  .navbar__menu {
+    display: grid;
+    place-items: center;
+  }
+
+  .navbar__links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 5% 20px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+
+    a {
+      padding: 14px 0;
+      font-family: var(--font-title);
+      font-size: 1.35rem;
+    }
+
+    a.active {
+      border-color: transparent;
+      color: var(--accent-text);
+    }
+  }
+
+  .navbar__links--open {
+    display: flex;
+  }
+}

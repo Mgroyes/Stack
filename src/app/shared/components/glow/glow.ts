@@ -19,6 +19,13 @@ export class Glow {
 
     this.y.set(event.clientY);
 
+    // Comparte la posición con los paneles (.panel en base.scss)
+    const root = document.documentElement.style;
+
+    root.setProperty('--mx', `${event.clientX}px`);
+
+    root.setProperty('--my', `${event.clientY}px`);
+
   }
 
 }

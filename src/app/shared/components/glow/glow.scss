@@ -10,8 +10,8 @@
 
   background: radial-gradient(
     circle,
-    rgba(109, 255, 85, .45) 0%,
-    rgba(109, 255, 85, .18) 40%,
+    var(--glow-1) 0%,
+    var(--glow-2) 40%,
     transparent 85%
   );
 
