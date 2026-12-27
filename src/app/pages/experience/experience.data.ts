@@ -78,7 +78,73 @@ export const JOBS = [
   },
 ];
 
-export const PROJECTS = [
+export interface Project {
+  id: string;
+  name: string;
+  summary: string;
+  points: string[];
+  technologies: string[];
+  url?: string; // sitio publicado: muestra el botón "Ver proyecto"
+  repo?: string; // repositorio: muestra el botón "Ver código"
+}
+
+// Sección "Ver proyectos"
+export const PROJECTS: Project[] = [
+  {
+    id: 'asoagroturi',
+    name: 'Asoagroturí',
+    summary:
+      'Sitio web y escuela virtual para una asociación agropecuaria y turística de productores del campo de Ariguaní, Magdalena.',
+    points: [
+      'Landing con la asociación, su territorio y el proyecto Fincas que Rinden.',
+      'Escuela virtual con 180 lecciones organizadas en 6 meses.',
+      '20 calculadoras, juegos, listas de chequeo y preguntas.',
+      'Avance guardado en el navegador.',
+      'Certificados descargables por lección, por mes y del programa completo.',
+      'Diseño adaptable a celular, tablet y computador.',
+    ],
+    technologies: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Vitest', 'Vercel'],
+    url: 'https://asoagroturi-landing-qx9f.vercel.app/',
+    repo: 'https://github.com/Mgroyes/asoagroturi-landing',
+  },
+  {
+    id: 'kuota',
+    name: 'Kuota Business',
+    summary:
+      'Propuesta de MVP para una fintech colombiana: landing y prototipo navegable para solicitar crédito empresarial de forma digital.',
+    points: [
+      'Landing con etapas, requisitos y preguntas frecuentes.',
+      'Prototipo con tres roles: representante legal, contadora y asesor.',
+      'Recorrido completo de la solicitud, desde los datos de la empresa hasta la oferta.',
+      'Seguimiento de documentos, estados y responsables.',
+      'Cálculo de la cuota según el plazo.',
+      'Diseño responsive con tema claro y oscuro.',
+    ],
+    technologies: ['HTML', 'CSS', 'JavaScript', 'UX/UI', 'Vercel'],
+    url: 'https://kuota-business.vercel.app',
+    repo: 'https://github.com/Mgroyes/kuota-business',
+  },
+  {
+    id: 'fractal',
+    name: 'Fractal Estudio Digital',
+    summary:
+      'Landing page para un estudio de diseño UX/UI, desarrollo web y soluciones digitales.',
+    points: [
+      'Desarrollo de SPA.',
+      'Secciones de servicios, proyectos, nosotros y proceso.',
+      'Formulario de contacto que abre WhatsApp con el mensaje redactado.',
+      'Diseño responsive con menú desplegable en móvil.',
+      'Optimización SEO.',
+      'Implementación y despliegue.',
+    ],
+    technologies: ['Angular', 'TypeScript', 'CSS', 'Font Awesome', 'Vercel'],
+    url: 'https://fractal-estudio-digital-v2.vercel.app/',
+    repo: 'https://github.com/Mgroyes/fractal-estudio-digital-v2',
+  },
+];
+
+// Sección "Proyectos prácticos"
+export const PRACTICE_PROJECTS: Project[] = [
   {
     id: 'freelancers',
     name: 'APP Freelancers',
@@ -123,21 +189,6 @@ export const PROJECTS = [
       'Diseño responsive.',
     ],
     technologies: ['React', 'Next.js', 'JavaScript', 'API REST'],
-  },
-  {
-    id: 'fractal',
-    name: 'Fractal Estudio Digital',
-    summary:
-      'Landing SPA desarrollada para un estudio digital orientado a servicios creativos y presencia digital.',
-    points: [
-      'Desarrollo de SPA.',
-      'Diseño responsive.',
-      'Integración de formulario de contacto.',
-      'Optimización SEO.',
-      'Optimización de rendimiento.',
-      'Implementación y despliegue.',
-    ],
-    technologies: ['Angular', 'TypeScript', 'Tailwind CSS', 'Formspree', 'Vercel'],
   },
   {
     id: 'chatbot',

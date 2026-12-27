@@ -1,7 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
-import { JOBS, PROJECTS } from './experience.data';
+import { JOBS, PRACTICE_PROJECTS, PROJECTS } from './experience.data';
 
 @Component({
   selector: 'app-experience',
@@ -13,7 +13,10 @@ import { JOBS, PROJECTS } from './experience.data';
 export class Experience {
   readonly jobs = JOBS;
 
-  readonly projects = PROJECTS;
+  readonly projectGroups = [
+    { title: 'Ver proyectos', projects: PROJECTS },
+    { title: 'Proyectos prácticos', projects: PRACTICE_PROJECTS },
+  ];
 
   // El primer proyecto abre desplegado para mostrar que hay detalle
   readonly openProject = signal<string | null>(PROJECTS[0].id);

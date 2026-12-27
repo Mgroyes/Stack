@@ -109,6 +109,13 @@
   font-weight: 500;
 }
 
+.project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
 @media (max-width: 760px) {
   .job,
   .project__content {
