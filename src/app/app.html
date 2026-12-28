@@ -5,19 +5,52 @@
   <router-outlet />
 </div>
 
+
 <footer class="footer">
   <div class="footer__inner">
+
     <p>© {{ year }} Miguel Rodríguez Yepes</p>
 
-    <ul class="footer__links">
-      <li><a href="mailto:mgroyes22@gmail.com">Correo</a></li>
-      <li><a href="tel:+573166156506">Teléfono</a></li>
-      <li>
-        <a href="https://www.behance.net/miguelrodrigu" target="_blank" rel="noopener">Behance</a>
-      </li>
-      <li>
-        <a href="https://github.com/Mgroyes?tab=repositories" target="_blank" rel="noopener">GitHub</a>
-      </li>
-    </ul>
+    <!-- REDES SOCIALES -->
+    <div class="footer-socials">
+
+      <a
+        href="https://www.behance.net/miguelrodrigu"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Behance"
+        class="social-link behance">
+        <fa-icon [icon]="faBehance"></fa-icon>
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/miguel-rodr%C3%ADguez-yepes-9715362b4/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn"
+        class="social-link linkedin">
+        <fa-icon [icon]="faLinkedin"></fa-icon>
+      </a>
+
+      <a
+        href="https://github.com/Mgroyes"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub"
+        class="social-link github">
+        <fa-icon [icon]="faGithub"></fa-icon>
+      </a>
+
+      <a
+        href="https://wa.me/573166156506"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp"
+        class="social-link whatsapp">
+        <fa-icon [icon]="faWhatsapp"></fa-icon>
+      </a>
+
+    </div>
+
   </div>
 </footer>
